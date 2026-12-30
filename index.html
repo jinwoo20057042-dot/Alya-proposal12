@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f6">
+<title>A little surprise for Alya ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Playfair+Display:wght@600;700&display=swap');
+:root{--pink:#f477a1;--deep:#d94f82;--ink:#59364b;--muted:#98798a}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:linear-gradient(145deg,#fff8fb,#ffeaf2 48%,#f1edff);overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;width:270px;height:270px;border-radius:50%;filter:blur(55px);opacity:.45;z-index:-1}body:before{background:#ffc5da;top:-90px;left:-100px}body:after{background:#d9caff;right:-100px;bottom:-100px}
+button{font:inherit;cursor:pointer}.wrap{min-height:100svh;display:grid;place-items:center;padding:22px 14px}
+.card{width:min(100%,620px);position:relative;text-align:center;padding:clamp(22px,5.5vw,46px);border:1px solid #fff;background:rgba(255,255,255,.84);backdrop-filter:blur(18px);border-radius:32px;box-shadow:0 22px 70px #a94d7020,inset 0 1px 0 white;overflow:hidden}
+.card:before{content:"";position:absolute;inset:9px;border:1px solid #f9dce7;border-radius:25px;pointer-events:none}
+.content{position:relative;z-index:1}.kicker{display:inline-flex;padding:8px 14px;border-radius:99px;background:#fff0f6;color:#c6537e;font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+h1{font:700 clamp(34px,8vw,54px)/1.08 "Playfair Display",Georgia,serif;color:var(--deep);margin:17px 0 12px}h2{font:700 26px "Playfair Display",Georgia,serif;color:var(--deep);margin:0 0 12px}
+p{line-height:1.72;margin:10px auto;max-width:450px;font-size:15px}.sub{color:var(--muted);font-size:13px}
+.art{font-size:clamp(72px,17vw,108px);line-height:1.3;margin:8px 0 2px;filter:drop-shadow(0 10px 8px #e58eae30);animation:float 3.4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-9px) rotate(2deg)}}
+.btn{border:0;border-radius:999px;padding:13px 21px;font-weight:900;transition:transform .2s,box-shadow .2s;min-height:47px}.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.primary{color:white;background:linear-gradient(135deg,#ff91b4,#e85b91);box-shadow:0 9px 20px #e85b9138}.secondary{color:#c6537e;background:#fff1f6;border:1px solid #f8d2e0}
+.actions{display:flex;justify-content:center;gap:11px;flex-wrap:wrap;margin-top:22px}.screen{display:none;animation:appear .45s ease both}.screen.active{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(12px) scale(.985)}to{opacity:1;transform:none}}
+.note{max-width:460px;margin:18px auto 0;padding:22px;text-align:left;background:linear-gradient(145deg,#fff9fc,#fff1f6);border:1px solid #f6d5e1;border-radius:20px;box-shadow:0 8px 24px #b84d7310}.note p{margin:10px 0}.sign{color:var(--deep);text-align:right;font-weight:900}
+.progress{display:flex;justify-content:center;gap:7px;margin:0 0 18px}.dot{width:7px;height:7px;border-radius:20px;background:#f3d3df;transition:.25s}.dot.on{width:23px;background:#ed80a5}
+.footer{margin-top:24px;color:#ad8b9c;font-size:11px;letter-spacing:.04em}.reason-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px auto 8px;max-width:480px}
+.reason{border:1px solid #f7d8e3;background:#fff8fb;border-radius:18px;padding:13px 7px;min-height:126px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;transition:.25s}.reason:hover{transform:translateY(-4px);box-shadow:0 10px 20px #d98aa51c}
+.reason .emoji{font-size:30px}.reason strong{font-size:12px;color:#bd527b}.reason span:last-child{font-size:11px;color:#98798a;line-height:1.35}
+.flower-row{display:flex;justify-content:center;gap:12px;margin:22px 0}.flower{width:68px;height:68px;border-radius:20px;border:1px solid #f6d2df;background:#fff6fa;font-size:34px;transition:.2s}.flower:hover{transform:translateY(-5px) rotate(-5deg);background:#ffedf4}
+.reveal{min-height:52px;margin:14px auto 0;padding:14px;border-radius:16px;background:#fff5f9;border:1px dashed #edb6ca;color:#b34c75;font-weight:800;max-width:430px}
+.music{position:absolute;top:20px;right:20px;width:44px;height:44px;border-radius:50%;border:1px solid #f5d4e0;background:linear-gradient(145deg,#fff,#ffe4ef);color:#c6537e;font-size:19px;z-index:3;box-shadow:0 6px 18px #d66b9726;animation:musicPulse 2.8s ease-in-out infinite}.music.playing{background:linear-gradient(145deg,#ff8db3,#e85b91);color:#fff;box-shadow:0 0 0 7px #fce0eb,0 8px 22px #d66b9750}@keyframes musicPulse{50%{transform:translateY(-2px);box-shadow:0 9px 23px #d66b973d}}
+.pinbox{max-width:330px;margin:18px auto 0;padding:20px;border-radius:22px;background:#fff7fa;border:1px solid #f6d6e2}
+.pinrow{display:flex;justify-content:center;gap:10px;margin:16px 0}.pinrow input{width:48px;height:55px;text-align:center;border:1px solid #efc3d4;border-radius:13px;background:white;font-size:25px;color:#c6537e;font-weight:900;outline:none}.pinrow input:focus{border-color:#e56b98;box-shadow:0 0 0 3px #fce0ea}
+.error{color:#c94b70;font-size:12px;min-height:18px;font-weight:800}
+.doorstage{height:260px;max-width:300px;margin:18px auto 4px;position:relative;perspective:900px;display:grid;place-items:center}
+.doorframe{position:relative;width:190px;height:240px;border:10px solid #9c6480;border-bottom:0;border-radius:95px 95px 0 0;background:#e8c5d4;overflow:hidden;box-shadow:0 12px 25px #9a55721e}
+.door{position:absolute;inset:0;background:linear-gradient(120deg,#bc819b,#9d6280);transform-origin:left center;transition:transform 1.35s cubic-bezier(.2,.75,.2,1);border:4px solid #e7c4d2;box-shadow:inset 0 0 0 8px #aa708a}
+.door:before{content:"♡";position:absolute;top:42%;left:50%;transform:translate(-50%,-50%);font-size:54px;color:#ffeaf2}.door:after{content:"";position:absolute;right:18px;top:55%;width:11px;height:11px;border-radius:50%;background:#ffdf9c;box-shadow:0 0 0 4px #8a506b}
+.door.open{transform:rotateY(-105deg)}.doorlight{position:absolute;inset:0;background:radial-gradient(ellipse,#fff4c9,#ffcee0 60%,#e8c5d4);opacity:0;transition:opacity 1s}.doorlight.on{opacity:1}
+.knock{animation:knock .38s ease 3}@keyframes knock{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px) rotate(-1deg)}75%{transform:translateX(4px) rotate(1deg)}}
+
+/* extra dreamy details */
+body{background:radial-gradient(ellipse at 12% 18%,#ffe0ec 0,transparent 34%),radial-gradient(ellipse at 88% 78%,#ded7ff 0,transparent 32%),linear-gradient(145deg,#fff8fb,#ffeaf2 48%,#f1edff)}
+.card{background:linear-gradient(145deg,rgba(255,255,255,.94),rgba(255,247,251,.91));border:1px solid #fff;box-shadow:0 25px 85px #a94d7028,0 4px 18px #d98aa51a,inset 0 1px 0 white}
+.card:after{content:"✦  ♡  ✧  ♡  ✦";position:absolute;bottom:13px;left:0;right:0;color:#efb4ca;letter-spacing:13px;font-size:10px;opacity:.85;pointer-events:none}
+.kicker{box-shadow:0 5px 14px #f3b5cb25;border:1px solid #ffe0eb}
+.art{filter:drop-shadow(0 12px 10px #e58eae38)}
+.note{background:linear-gradient(145deg,#fffafd,#fff0f6 75%,#fff8fb);box-shadow:0 12px 30px #b84d7318;position:relative}
+.note:after{content:"♡";position:absolute;right:16px;top:8px;font-size:25px;color:#efb4ca;transform:rotate(12deg)}
+.reason{background:linear-gradient(150deg,#fff,#fff4f8);box-shadow:0 7px 18px #d98aa510}
+.flower{box-shadow:0 8px 18px #d98aa51c}
+.btn{letter-spacing:.01em}.primary{background:linear-gradient(115deg,#ff9fbe,#f477a1 48%,#df568d);box-shadow:0 10px 24px #e85b9145}
+.sparkle{position:fixed;z-index:0;pointer-events:none;color:#e99ab8;opacity:0;animation:twinkle 3.8s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.5) rotate(0)}45%{opacity:.85;transform:scale(1.15) rotate(35deg)}}
+.floaty{position:fixed;bottom:-35px;z-index:5;pointer-events:none;animation:rise linear forwards;filter:drop-shadow(0 4px 5px #d98aa530)}
+@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:450px){.card{border-radius:26px}.actions{flex-direction:column}.actions .btn{width:100%}.reason-grid{gap:6px}.reason{padding:11px 5px;min-height:120px}.doorstage{transform:scale(.9);margin-top:4px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap"><section class="card"><button class="music" id="musicBtn" aria-label="Toggle background music" title="Toggle background music">♫</button><div class="content">
+<div class="progress"><span class="dot on"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+
+<section class="screen active" id="gate">
+ <div class="kicker">✧ a little secret place ✧</div>
+ <div class="art" aria-hidden="true">🏡💗</div>
+ <h1>Welcome, Alya</h1>
+ <p>There’s a tiny surprise waiting behind this door.<br>But first, a little secret code…</p>
+ <div class="pinbox">
+  <p style="font-weight:900;color:#bd527b;margin-top:0">Enter the secret PIN 🔐</p>
+  <div class="pinrow" aria-label="Four digit PIN">
+   <input inputmode="numeric" maxlength="1" aria-label="PIN digit 1">
+   <input inputmode="numeric" maxlength="1" aria-label="PIN digit 2">
+   <input inputmode="numeric" maxlength="1" aria-label="PIN digit 3">
+   <input inputmode="numeric" maxlength="1" aria-label="PIN digit 4">
+  </div>
+  <p class="sub">Hint: a little number made of love ♡</p>
+  <button class="btn primary" id="unlock">Unlock the door ✨</button>
+  <div class="error" id="pinError" aria-live="polite"></div>
+ </div>
+ <div class="footer">psst… knock knock! 🚪</div>
+</section>
+
+<section class="screen" id="knock">
+ <div class="kicker">✧ someone is at the door ✧</div>
+ <h1>Knock, knock…</h1>
+ <p>Give the door a little knock to see what’s waiting inside.</p>
+ <div class="doorstage" id="doorStage"><div class="doorlight" id="doorLight"></div><div class="doorframe"><div class="door" id="door"></div></div></div>
+ <div class="actions"><button class="btn primary" id="knockBtn">Knock on the door 🚪</button></div>
+ <p class="sub" id="doorHint">Tap three times…</p>
+</section>
+
+<section class="screen" id="welcome">
+ <div class="kicker">✧ a tiny surprise for you ✧</div><div class="art">🐰💗</div><h1>Hey, Alya!</h1>
+ <p>You made it! I made this little page with you in mind.<br>It’s simple, sweet, and has a few little surprises waiting for you…</p>
+ <p class="sub">Ready for your little surprise?</p>
+ <div class="actions"><button class="btn primary" onclick="go('letter',3)">Open your letter 💌</button></div>
+</section>
+
+<section class="screen" id="letter">
+ <div class="kicker">♡ a note from me ♡</div><div class="art">💌🌷</div><h2>A little something for you</h2>
+ <div class="note"><p>Hey Alya,</p><p>I don’t know the perfect words to say this, but I wanted to be honest. Talking to you has a way of making an ordinary day feel a little brighter.</p><p>I like your vibe, and I’d love to get to know you more — slowly, naturally, and without any pressure.</p><p class="sign">From someone who thinks you’re special ♡</p></div>
+ <div class="actions"><button class="btn primary" onclick="go('reasons',4)">A few little things… 🌸</button></div>
+</section>
+
+<section class="screen" id="reasons">
+ <div class="kicker">✧ just a few reasons ✧</div><div class="art">🧸🌷</div><h2>Little things I appreciate</h2><p class="sub">Tap a card to turn it over.</p>
+ <div class="reason-grid">
+  <button class="reason" onclick="flip(this,'Your vibe','There’s something naturally lovely about the way you are. 💗')"><span class="emoji">🌷</span><strong>Your vibe</strong><span>tap to reveal</span></button>
+  <button class="reason" onclick="flip(this,'Your smile','It has a way of making a moment feel brighter. ✨')"><span class="emoji">☀️</span><strong>Your smile</strong><span>tap to reveal</span></button>
+  <button class="reason" onclick="flip(this,'Getting to know you','I’d like to discover more little things that make you, you. 🫶')"><span class="emoji">🦋</span><strong>You</strong><span>tap to reveal</span></button>
+ </div><div class="actions"><button class="btn primary" onclick="go('flower',5)">A tiny flower for you 🌼</button></div>
+</section>
+
+<section class="screen" id="flower">
+ <div class="kicker">✿ pick a little flower ✿</div><div class="art">🌸🐇</div><h2>Choose one, Alya</h2><p class="sub">Each flower has a tiny message hidden inside.</p>
+ <div class="flower-row"><button class="flower" onclick="flower('You deserve soft days, genuine smiles, and people who are kind to your heart. 🌷')">🌷</button><button class="flower" onclick="flower('I hope today gives you at least one little reason to smile. 🌼')">🌼</button><button class="flower" onclick="flower('Some people make the world feel a little more colourful. You do that. 🌸')">🌸</button></div>
+ <div class="reveal" id="flowerMessage">Your little message will appear here ♡</div><div class="actions"><button class="btn primary" onclick="go('ask',6)">Now, one question… 💞</button></div>
+</section>
+
+<section class="screen" id="ask">
+ <div class="kicker">✧ the tiny big question ✧</div><div class="art">🥹🌸</div><h1>Alya, will you…</h1>
+ <p style="font-size:18px;font-weight:900;color:#75435b">give us a chance to make something lovely together? 💗</p><p class="sub">Whatever your answer is, I’ll respect it. Take your time.</p>
+ <div class="actions"><button class="btn primary" onclick="go('yes',6);celebrate()">Yes, let's see! 💖</button><button class="btn secondary" onclick="go('time',6)">I need some time 🌼</button></div>
+ <div class="footer">no pressure, just honesty and a little courage ♡</div>
+</section>
+<section class="screen" id="yes"><div class="kicker">a happy little moment</div><div class="art">🐻‍❄️💕</div><h1>You made me smile!</h1><p>Thank you, Alya. Let's take it one step at a time, keep being ourselves, and see where this little story goes. 🌷</p><p class="sub">Here's to getting to know each other better. ♡</p></section>
+<section class="screen" id="time"><div class="kicker">that's completely okay</div><div class="art">🐱🌼</div><h1>Take your time</h1><p>No rush at all, Alya. I appreciate you being honest, and I respect whatever you feel. 💗</p><p class="sub">A little kindness matters most.</p></section>
+<div class="footer">✧ a little page, a little magic, a little you ✧<br>made with a little courage & lots of kindness <span style="color:#ed80a5">♥</span></div>
+</div></section></main>
+
+<script>
+// Change this four-digit PIN before sharing the page.
+const SECRET_PIN='1430';
+function go(id,n){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('on',i===n-1));window.scrollTo({top:0,behavior:'smooth'})}
+const pinInputs=[...document.querySelectorAll('.pinrow input')];
+pinInputs.forEach((el,i)=>{el.addEventListener('input',()=>{el.value=el.value.replace(/\D/g,'').slice(-1);if(el.value&&pinInputs[i+1])pinInputs[i+1].focus()});el.addEventListener('keydown',e=>{if(e.key==='Backspace'&&!el.value&&pinInputs[i-1])pinInputs[i-1].focus();if(e.key==='Enter')unlock()})});
+function unlock(){const entered=pinInputs.map(x=>x.value).join('');if(entered===SECRET_PIN){document.getElementById('pinError').textContent='';go('knock',1)}else{document.getElementById('pinError').textContent='Not quite! Try the little love number again 💗';pinInputs.forEach(x=>x.value='');pinInputs[0].focus()}}
+document.getElementById('unlock').addEventListener('click',unlock);
+let knocks=0;document.getElementById('knockBtn').addEventListener('click',()=>{const stage=document.getElementById('doorStage');stage.classList.remove('knock');void stage.offsetWidth;stage.classList.add('knock');knocks++;document.getElementById('doorHint').textContent=knocks<3?`Knock ${knocks}/3… one more little knock!`:'The door is opening… 💗';if(knocks===3){document.getElementById('door').classList.add('open');document.getElementById('doorLight').classList.add('on');document.getElementById('knockBtn').disabled=true;setTimeout(()=>go('welcome',2),1550)}});
+function flip(btn,title,msg){btn.innerHTML='<span class="emoji">💌</span><strong>'+title+'</strong><span>'+msg+'</span>';btn.style.background='#fff0f6';btn.style.borderColor='#efa9c2'}
+function flower(msg){document.getElementById('flowerMessage').textContent=msg}
+function pop(){const e=document.createElement('span');e.className='floaty';e.textContent=['💗','💕','🌸','✨','💖'][Math.floor(Math.random()*5)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(17+Math.random()*22)+'px';e.style.animationDuration=(3.8+Math.random()*2.2)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),6500)}
+function celebrate(){for(let i=0;i<36;i++)setTimeout(pop,i*80)}
+setInterval(()=>{if(Math.random()>.42)pop()},1700);
+
+// Original soft instrumental tune, generated inside the page (no YouTube or external song).
+const musicBtn=document.getElementById('musicBtn');
+let audioCtx=null, musicTimer=null, noteIndex=0, musicOn=false;
+const melody=[659.25,783.99,880,783.99,698.46,659.25,587.33,659.25,523.25,587.33,659.25,783.99,698.46,659.25,587.33,523.25];
+function playNote(){if(!audioCtx||!musicOn)return;const now=audioCtx.currentTime;const freq=melody[noteIndex%melody.length];noteIndex++;const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();const soft=audioCtx.createOscillator(),softGain=audioCtx.createGain();osc.type='sine';osc.frequency.value=freq;soft.type='sine';soft.frequency.value=freq/2;gain.gain.setValueAtTime(.0001,now);gain.gain.exponentialRampToValueAtTime(.055,now+.08);gain.gain.exponentialRampToValueAtTime(.0001,now+.62);softGain.gain.setValueAtTime(.0001,now);softGain.gain.exponentialRampToValueAtTime(.018,now+.1);softGain.gain.exponentialRampToValueAtTime(.0001,now+.7);osc.connect(gain).connect(audioCtx.destination);soft.connect(softGain).connect(audioCtx.destination);osc.start(now);soft.start(now);osc.stop(now+.7);soft.stop(now+.75)}
+async function toggleMusic(){if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();if(audioCtx.state==='suspended')await audioCtx.resume();musicOn=!musicOn;if(musicOn){musicBtn.classList.add('playing');musicBtn.textContent='♫';playNote();musicTimer=setInterval(playNote,520)}else{musicBtn.classList.remove('playing');clearInterval(musicTimer);musicTimer=null;musicBtn.textContent='♫'}}
+musicBtn.addEventListener('click',toggleMusic);
+// Tiny twinkles around the page add a little dreamy atmosphere.
+for(let i=0;i<15;i++){const star=document.createElement('span');star.className='sparkle';star.textContent=['✦','✧','♡'][i%3];star.style.left=(4+(i*37)%92)+'vw';star.style.top=(7+(i*23)%84)+'vh';star.style.animationDelay=(i*.31)+'s';star.style.fontSize=(10+(i%3)*5)+'px';document.body.appendChild(star)}
+</script>
+</body></html>
